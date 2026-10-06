@@ -285,6 +285,9 @@ This project demonstrates an end-to-end Data Analyst workflow:
 
 ## Author
 
-**Sai Prakash**
+**Sai Prakash Lingala**
 
 Aspiring Data Analyst | SQL | Excel | Databricks | Data Visualization
+
+- GitHub: https://github.com/saiprakash-db
+- LinkedIn: https://www.linkedin.com/in/sai-prakash-lingala-400854287
