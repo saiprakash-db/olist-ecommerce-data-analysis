@@ -1,4 +1,4 @@
-# Olist E-Commerce Analytics — Business Insights
+# Olist E-Commerce Analytics: Business Insights
 
 ## 1. Executive Summary
 
